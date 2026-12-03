@@ -2,6 +2,10 @@
 
 # Laravel Rust GitHub Readme
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-github-readme?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-github-readme/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-github-readme/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-github-readme/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-github-readme?style=flat-square)](LICENSE.md)
+
 Fetch a GitHub repository's README and render it to HTML in [Laravel for Rust](https://laravel.com/rust):
 
 - conditional (ETag) requests;
