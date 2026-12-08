@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-github-readme"
+name = "jeffersongoncalves-laravel-rust-github-readme"
 version = "0.2.0"
 edition = "2024"
 rust-version = "1.99"
@@ -7,6 +7,9 @@ description = "Render GitHub repository READMEs to HTML in Laravel for Rust: ETa
 license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-github-readme"
 keywords = ["laravel", "github", "readme", "markdown"]
+
+[lib]
+name = "laravel_rust_github_readme"
 
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false }
